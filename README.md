@@ -2,7 +2,7 @@
 # D Flip-Flop Design
 
 ## Overview
-This repository contains the RTL implementation for a **D Flip-Flop (DFF)** with synchronous reset. T
+This repository contains the RTL implementation for a **D Flip-Flop (DFF)** with synchronous reset.
 ---
 
 ## Repository Structure
@@ -24,4 +24,4 @@ d_flip_flop_design_verification/
 
 ---
 
-
+'''
