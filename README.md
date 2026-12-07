@@ -1,27 +1,21 @@
+# D Flip-Flop (DFF) — Verilog RTL Design
 
-# D Flip-Flop Design
+A D Flip-Flop with synchronous reset implemented in Verilog HDL (`rtl/dff.v`).
 
-## Overview
-This repository contains the RTL implementation for a **D Flip-Flop (DFF)** with synchronous reset.
----
+## Ports
+
+| Signal | Direction | Description |
+| :--- | :--- | :--- |
+| `clk` | Input | Clock signal (positive-edge triggered) |
+| `rst` | Input | Synchronous active-high reset |
+| `din` | Input | Data input |
+| `dout` | Output | Data output |
+
+## Behavior
+
+- On a rising edge of `clk` (`posedge clk`), if `rst` is high, `dout` resets to `1'b0`.
+- Otherwise, `dout` captures `din` (`dout <= din`).
 
 ## Repository Structure
-```text
-d_flip_flop_design_verification/
-├── rtl/
-│   └── dff.sv          # D Flip-Flop RTL Design
 
-## Design Specification
-
-* **Module Name:** `dff`
-* **Trigger:** Rising edge of clock (`posedge clk`)
-* **Reset:** Synchronous high active reset (`rst`)
-* **Functionality:**
-* If `rst == 1'b1`, output `dout` is cleared to `0`.
-* Otherwise, output `dout` samples input `din` on the positive clock edge.
-
-
-
----
-
-'''
+- `rtl/dff.v` — RTL design module for the D Flip-Flop.
