@@ -8,9 +8,9 @@ module dff (
 
   always @(posedge clk) begin
     if (rst) begin
-      dout <= 1'b0;      // Synchronous reset
+      dout <= 1'b0;      
     end else begin
-      dout <= din;       // Pass input to output on clock edge
+      dout <= din;      
     end
   end
 
