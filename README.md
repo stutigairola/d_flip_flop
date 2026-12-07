@@ -2,8 +2,7 @@
 # D Flip-Flop Design
 
 ## Overview
-This repository contains the RTL implementation and a layered SystemVerilog testbench for a **D Flip-Flop (DFF)** with synchronous reset. The verification environment utilizes Object-Oriented Programming (OOP) concepts, mailboxes, and events to conduct self-checking functional verification.
-
+This repository contains the RTL implementation for a **D Flip-Flop (DFF)** with synchronous reset. T
 ---
 
 ## Repository Structure
@@ -25,12 +24,4 @@ d_flip_flop_design_verification/
 
 ---
 
-## Simulation & Tools
 
-* **Language:** SystemVerilog
-* **Simulator:** Run on [EDA Playground](https://www.edaplayground.com/)
-* **Waveform Viewer:** EPWave (`dump.vcd`)
-
-```
-
-```
